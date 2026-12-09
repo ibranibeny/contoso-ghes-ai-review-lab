@@ -1,0 +1,19 @@
+s01:  15.7s 124 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s02:  49.9s 394 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s03:  36.6s 290 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s04:  19.3s 153 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s05:  29.5s 233 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s06:  19.8s 156 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s07:  26.9s 212 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s08:  13.1s 103 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s09:  20.9s 165 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s10:  38.8s 307 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s11:  18.5s 146 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s12:  27.4s 216 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s13:  23.9s 189 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s14:  24.6s 195 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s15:  24.3s 192 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s16:  19.0s 150 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s17:  14.5s 114 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+s18:  18.5s 146 KB, en-US-Grant:MAI-Voice-2.1 [educational] ogg, 0 word marks
+total 441.18 s; 17 parts

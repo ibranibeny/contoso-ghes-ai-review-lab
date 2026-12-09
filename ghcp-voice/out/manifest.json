@@ -1,0 +1,322 @@
+{
+ "status": "done",
+ "source_sha": "01e7cae61e9af8fdc73cb7cad841e6e479f4ad64",
+ "voice": "en-US-Grant:MAI-Voice-2.1",
+ "style": "educational",
+ "format": "ogg",
+ "segments": [
+  {
+   "id": "s01",
+   "file": "s01.ogg",
+   "dur": 15.726,
+   "bytes": 127666,
+   "sha256": "dc84ae7e70508f8a8416676b1fec651cd73a1595650eae70c7dc988120494499",
+   "words": []
+  },
+  {
+   "id": "s02",
+   "file": "s02.ogg",
+   "dur": 49.868,
+   "bytes": 404248,
+   "sha256": "29c3a4acea459a2375eb0236ad38294b656d680d09a4a36fbdbfb3332cf8779c",
+   "words": []
+  },
+  {
+   "id": "s03",
+   "file": "s03.ogg",
+   "dur": 36.62,
+   "bytes": 296991,
+   "sha256": "6ac16ebf70d76b79b30145e8f757a7cc8bccc5456cf898b873152435fa904696",
+   "words": []
+  },
+  {
+   "id": "s04",
+   "file": "s04.ogg",
+   "dur": 19.308,
+   "bytes": 156674,
+   "sha256": "e89ff4e84ede38883e5522ad1ab2587d84a6520f010cc8269714d6981afa79c7",
+   "words": []
+  },
+  {
+   "id": "s05",
+   "file": "s05.ogg",
+   "dur": 29.532,
+   "bytes": 239458,
+   "sha256": "9540a302d63e136cd0ebfb4096cce3f785bd8f15bf6556bdf7a0bb668176c3c3",
+   "words": []
+  },
+  {
+   "id": "s06",
+   "file": "s06.ogg",
+   "dur": 19.772,
+   "bytes": 160404,
+   "sha256": "1c60dce539b2883989855c36d2acfd01213f774f2d688146d4ac362a45d0e623",
+   "words": []
+  },
+  {
+   "id": "s07",
+   "file": "s07.ogg",
+   "dur": 26.892,
+   "bytes": 218071,
+   "sha256": "3871be4224ddd53b52392fb0866a58dc47acbb5416836313e119fc9bc2f550d7",
+   "words": []
+  },
+  {
+   "id": "s08",
+   "file": "s08.ogg",
+   "dur": 13.1,
+   "bytes": 106440,
+   "sha256": "b0c2fcaafed0ed53a4c7fa01399ca9f02f215449d78c2b65fd6409d9f8f07ae2",
+   "words": []
+  },
+  {
+   "id": "s09",
+   "file": "s09.ogg",
+   "dur": 20.924,
+   "bytes": 169796,
+   "sha256": "bdb337e18557f495a406dc3d0f05fa6c03deab0eb108796b949a7f65ddc0a3fe",
+   "words": []
+  },
+  {
+   "id": "s10",
+   "file": "s10.ogg",
+   "dur": 38.78,
+   "bytes": 314487,
+   "sha256": "4047b906356b32c84b91191209bf54b1f6054fdc3eb75a508cc9c322c2b8f797",
+   "words": []
+  },
+  {
+   "id": "s11",
+   "file": "s11.ogg",
+   "dur": 18.476,
+   "bytes": 150019,
+   "sha256": "4500bf2c4f12995c946a8c54936fe477a76e331145ce38a7c56627015ad3715f",
+   "words": []
+  },
+  {
+   "id": "s12",
+   "file": "s12.ogg",
+   "dur": 27.356,
+   "bytes": 221962,
+   "sha256": "b6158da1b8c933b2103f1c4c2a9f8c89954fc2a6fef659f5174c678a5d67a85f",
+   "words": []
+  },
+  {
+   "id": "s13",
+   "file": "s13.ogg",
+   "dur": 23.884,
+   "bytes": 193759,
+   "sha256": "5a890f6e804b1ffc1b9ae43f97d610f1cd3a0412790fda4d7f34afe34a34b330",
+   "words": []
+  },
+  {
+   "id": "s14",
+   "file": "s14.ogg",
+   "dur": 24.62,
+   "bytes": 199770,
+   "sha256": "ec2a7fd3e7da40c35138860ee4bc268e2bfaa7575aa896716c812a1b49bb63c9",
+   "words": []
+  },
+  {
+   "id": "s15",
+   "file": "s15.ogg",
+   "dur": 24.332,
+   "bytes": 197328,
+   "sha256": "b9e86e0abd0aafb54c44d32c8890e1bb0f1ef9bb05c74a176dc93610a4f219be",
+   "words": []
+  },
+  {
+   "id": "s16",
+   "file": "s16.ogg",
+   "dur": 19.004,
+   "bytes": 154232,
+   "sha256": "a0986786fccae70aea1e23ac9cf31b7bfa4e256441ddfdb890358778b4a40d73",
+   "words": []
+  },
+  {
+   "id": "s17",
+   "file": "s17.ogg",
+   "dur": 14.46,
+   "bytes": 117442,
+   "sha256": "4ea661201945204d6102d6819e93099003ebd05a441540ba0bd300f1ac181a6d",
+   "words": []
+  },
+  {
+   "id": "s18",
+   "file": "s18.ogg",
+   "dur": 18.524,
+   "bytes": 150341,
+   "sha256": "7fda2b98f32939febc64d7f5f720c2b01e1a6cfc97225c1f90a6d98de06b0aed",
+   "words": []
+  }
+ ],
+ "attempts": [
+  {
+   "seg": "s01",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s02",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s03",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s04",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s05",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s06",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s07",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s08",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s09",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s10",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s11",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s12",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s13",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s14",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s15",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s16",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s17",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  },
+  {
+   "seg": "s18",
+   "voice": "en-US-Grant:MAI-Voice-2.1",
+   "style": "educational",
+   "format": "ogg",
+   "ok": true,
+   "error": null
+  }
+ ],
+ "total": 441.18,
+ "bundle_bytes": 3604480,
+ "bundle_sha256": "7ff38e6b1f94968f60d45f0bba21912cbf4923a56bb3644f0a054506620dba2b",
+ "parts": 17,
+ "part_sha256": [
+  "cd5ee0b5180ea9ed9080fc813566f89c4cbfc69d92e99ffeb214ab394fd92186",
+  "2c4f56f1ff8d175c6cacb2011c885bf9e5d92172adf8c1203becdef727cd00d7",
+  "bd71f37d8d3124c53dae5e23e7572f62d9b35d7ce1505cd38cb8c36ff056e73c",
+  "dbc45462416528d6fa3f6771cd66ccb41643fdcbc3ad166974cede280e718c81",
+  "5381439c8b60348f2a8a326fb6a43f108ec9f18ead7d300ffa76b9c9c019b1ee",
+  "36be1fcdef623bc566a5de16f10c37a56ce98a1eb54d198e1f2d620852090176",
+  "f5de4107def8859210662a863e17af485dc7230b20395e695f0f102be2999f85",
+  "7ce18436d3a9b0667a47d0e1cef387e0b648648dc877f4865d340632bbfee8c0",
+  "a90d5ffc47540f0b1884b87cab5d89a16f09b84912220ed627937aab7dae66a4",
+  "73dee2778ca2a82fa3bc930a6394e94215e8ec79b8fcb11f080b7ae3cdf6e275",
+  "388ae4f713e866eb9358826a175003acdba4bd67ea6c1ba4eff0799d2d6fa894",
+  "5119a4f21f1e1759768ba54f2e26b6b13eca6a1d8d6603a8f4ff7c2ae1fc2f30",
+  "c9d102f8f3aced55c36ecbc2250c49d1a7ae218168aa6149983aa110adc53857",
+  "f7a062e3b426da816b818676c7f17d90c4656e3585a3c7230d7f0db4140206cb",
+  "c7274142974f85892b6ba8b1c3b47514b1fb01b4d9a86d0822b7c0e740d81deb",
+  "b16b4e86c9b7af488cae40176aa3deadead72702cdbcebd33b9ba5bb26640c9d",
+  "c1c8aa4dcab4d91210dc28d60806543bdacfce655b77c875e05dee443ec4c91b"
+ ]
+}
