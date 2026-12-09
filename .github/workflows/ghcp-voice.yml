@@ -1,0 +1,44 @@
+# Narration for the GHCP Azure billing guide video: MAI-Voice via Azure AI Speech, keyless (GitHub OIDC).
+name: GHCP guide voice (MAI-Voice)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['ghcp-voice/narration.json', 'ghcp-voice/synth.py', '.github/workflows/ghcp-voice.yml']
+permissions:
+  id-token: write
+  contents: write
+concurrency: ghcp-voice
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          allow-no-subscriptions: true
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libasound2t64 >/dev/null
+          pip install -q azure-cognitiveservices-speech azure-identity
+      - name: Narration (MAI-Voice)
+        env:
+          SPEECH_ENDPOINT: ${{ vars.SPEECH_ENDPOINT }}
+        run: |
+          mkdir -p ghcp-voice/out
+          python3 ghcp-voice/synth.py 2>&1 | tee ghcp-voice/out/log.txt
+          exit ${PIPESTATUS[0]}
+      - name: Commit the result
+        if: always()
+        run: |
+          mkdir -p ghcp-voice/out
+          printf '{"sha": "%s", "run_id": "%s", "job_status": "%s"}\n' "${{ github.sha }}" "${{ github.run_id }}" "${{ job.status }}" > ghcp-voice/out/last-run.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A ghcp-voice/out
+          git diff --cached --quiet && exit 0
+          git commit -q -m "GHCP guide voice: MAI-Voice build (${{ job.status }})"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
